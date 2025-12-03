@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Game Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>My Game Hub</h1>
+    <input type="text" id="search" placeholder="Search games...">
+</header>
+
+<div class="game-list" id="gameList">
+
+    <!-- Stickman Hook REAL clone -->
+    <div class="game-card" data-name="swingin stickman hook grapple">
+        <h3>Swingin’ (Stickman Hook)</h3>
+        <button onclick="openGame('https://stickmanhookgame.com/')">Play</button>
+    </div>
+
+    <!-- Hanger clone -->
+    <div class="game-card" data-name="hanger stickman hook swing">
+        <h3>Hanger</h3>
+        <button onclick="openGame('https://ubg98.github.io/Hanger/')">Play</button>
+    </div>
+
+    <!-- Minecraft clones -->
+    <div class="game-card" data-name="minecraft voxel classic">
+        <h3>MineKhan (Minecraft)</h3>
+        <button onclick="openGame('https://classic.minecraft.khanacademy.org/')">Play</button>
+    </div>
+
+    <div class="game-card" data-name="minecraft voxel sandbox 3d">
+        <h3>Minecraft Classic Clone</h3>
+        <button onclick="openGame('https://d1tm91r4ytbt54.cloudfront.net/2779cbcb-a02f-48a3-9e2e-95a8d123d165/1685483461665/web/index.html')">Play</button>
+    </div>
+
+</div>
+
+<!-- Pop-up game modal -->
+<div class="modal" id="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeGame()">&times;</span>
+        <iframe id="gameFrame" src="" allowfullscreen></iframe>
+    </div>
+</div>
+<div class="game-card" data-name="dino jump trex dinosaur">
+    <h3>Dino Run</h3>
+    <button onclick="openGame('https://chromedino.com/')">Play</button>
+</div>
+<div class="game-card" data-name="slope 3d ball">
+    <h3>Slope</h3>
+    <button onclick="openGame('https://slopegame.io/game/slope/')">Play</button>
+</div>
+<div class="game-card" data-name="flappy bird flappy">
+    <h3>Flappy Bird</h3>
+    <button onclick="openGame('https://flappybird.io/')">Play</button>
+</div>
+<div class="game-card" data-name="retro bowl football">
+    <h3>Retro Bowl</h3>
+    <button onclick="openGame('https://retrobowl.me/')">Play</button>
+</div>
+<div class="game-card" data-name="1v1 lol shooter">
+    <h3>1v1.LOL</h3>
+    <button onclick="openGame('https://1v1.lol/')">Play</button>
+</div>
+<div class="game-card" data-name="hextris puzzle">
+    <h3>Hextris</h3>
+    <button onclick="openGame('https://hextris.io/')">Play</button>
+</div>
+<div class="game-card" data-name="cookie clicker idle">
+    <h3>Cookie Clicker</h3>
+    <button onclick="openGame('https://orteil.dashnet.org/cookieclicker/')">Play</button>
+</div>
+<div class="game-card" data-name="crossy road frogger">
+    <h3>Crossy Road</h3>
+    <button onclick="openGame('https://crossyroad.io/game/')">Play</button>
+</div>
+<div class="game-card" data-name="pacman retro">
+    <h3>Pac-Man</h3>
+    <button onclick="openGame('https://pacman.live/')">Play</button>
+</div>
+<div class="game-card" data-name="tetris blocks retro">
+    <h3>Tetris</h3>
+    <button onclick="openGame('https://tetris.com/play-tetris')">Play</button>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
